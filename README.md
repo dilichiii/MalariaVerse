@@ -53,8 +53,3 @@ The renderer builds meshes from parametric surfaces (ellipsoids, biconcave red-c
 
 Run `node --check app.js`, `node test-ui.cjs`, and `node test-xr.cjs`. The mocked XR test verifies support detection, creation of an immersive session, per-eye viewport rendering, stage navigation, and desktop restoration.
 
-## Publish to GitHub Pages
-Create a new repository named `malariaverse`, upload the contents of this folder to its root, and commit. In repository Settings → Pages, select “Deploy from a branch,” choose main and /(root), then Save. GitHub will show the deployed site URL when it is ready.
-
-## Portfolio integrity
-This is an independent educational prototype, not pre-development of a hackathon submission. Review the code, run the project, make your own changes, and accurately describe your contributions and any AI assistance when presenting it.
